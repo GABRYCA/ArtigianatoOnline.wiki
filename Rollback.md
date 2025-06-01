@@ -11,13 +11,13 @@ Stamperà a console una list delle commit, copiare il codice di una precedente f
 git revert codice
 ```
 
-Ora è il momento di fare un git push dello stato precedente:
+Fare un git push dello stato precedente:
 ```
 git push origin deployment
 ```
-Nota: deployment è il branch usato in questo progetto di default per pubblicare il progetto. Se si ha creato un altro branch di deployment, cambiare il nome.
+Nota: deployment è il branch usato in questo progetto di default. Se si ha creato un altro branch di deployment, usate quello.
 
-Questo dovrebbe anche attivare una github action automatica (con workflow), nel nostro progetto specifico rilancerà docker compose con le modifiche precedenti.
+Questo dovrebbe anche attivare una github action automatica (con workflow), nello specifico rilancerà docker compose con le modifiche precedenti.
 
 ## Riavvio manuale
 In altro caso, potrebbe essere necessario riavviare manualmente il progetto, quindi eseguire i seguenti comandi:
