@@ -5,7 +5,7 @@ Prima di eseguire il rollback, si consiglia di individuare il codice della commi
 ```
 git log
 ```
-Stampera a console una list delle commit, copiare il codice di una precedente funzionante e proseguire.
+Stamperà a console una list delle commit, copiare il codice di una precedente funzionante e proseguire.
 
 ```
 git revert codice
