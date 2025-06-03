@@ -77,3 +77,6 @@ Come eseguire un rollback del progetto ad uno stato precedente: [qui](https://gi
 
 ## Testing
 [Testing - Unit e Integration Test](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Testing-(Unit-e-Integration-Testing))
+
+## Workflow (aggiornamento automatico)
+Come settare il workflow: [qui](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Workflow-e-aggiornamento-automatico)
