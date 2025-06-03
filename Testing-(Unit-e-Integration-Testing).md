@@ -16,3 +16,11 @@ Oltre ad una pagina di status a https://tuodominio.tld/status.html (eg. https://
   - `docker-compose exec backend npm run clear` (usare `sudo` se necessario, `docker compose` se si stia usando una versione più recente di docker).
 - Se si volessero reimpostare utenti di default e prodotti d'esempio, avviare il seeding:
   - `docker-compose exec backend npm run seed` (usare `sudo` se necessario, `docker compose` se si stia usando una versione più recente di docker).
+
+### Lista comandi completa disponibili per il backend:
+```console
+docker-compose exec backend npm run setup-db # Setup del database, avviato automaticamente al primo avvio.
+docker-compose exec backend npm run seed # Seeding con dati d'esempio, solitamente avviato automaticamente al primo avvio.
+docker-compose exec backend npm run clear # Ripulisce il database da tutti i dati.
+docker-compose exec backend npm run test # Avvio dei test (ATTENZIONE! Comando distruttivo, resetta il database! Ci sarà una perdita dei dati).
+```
