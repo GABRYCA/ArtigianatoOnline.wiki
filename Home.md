@@ -74,3 +74,6 @@ PostgresSQL
 
 ## Rollback:
 Come eseguire un rollback del progetto ad uno stato precedente: [qui](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Rollback)
+
+## Testing
+[Testing - Unit e Integration Test](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Testing-(Unit-e-Integration-Testing))
