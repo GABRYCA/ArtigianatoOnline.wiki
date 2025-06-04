@@ -23,4 +23,5 @@ docker-compose exec backend npm run setup-db # Setup del database, avviato autom
 docker-compose exec backend npm run seed # Seeding con dati d'esempio, solitamente avviato automaticamente al primo avvio.
 docker-compose exec backend npm run clear # Ripulisce il database da tutti i dati.
 docker-compose exec backend npm run test # Avvio dei test (ATTENZIONE! Comando distruttivo, resetta il database! Ci sarà una perdita dei dati).
+docker-compose exec backend npm run admin # Console interattiva per la gestione degli admins.
 ```
