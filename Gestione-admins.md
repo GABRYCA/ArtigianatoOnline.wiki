@@ -6,7 +6,7 @@ Sistema per la gestione degli utenti amministratori da console.
 
 ### Menù Interattivo
 ```bash
-npm run admin
+docker-compose exec backend npm run admin
 ```
 Avvia il menù interattivo console con tutte le funzionalità:
 - Creazione nuovi admin
