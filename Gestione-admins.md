@@ -25,7 +25,7 @@ Avvia il menù interattivo console con tutte le funzionalità:
 - Password di minimo 8 caratteri
 - Username (tra virgolette se con caratteri speciali)
 
-### Scenario 2: Gestione Completa
+### In breve
 ```bash
 # Avvia il sistema interattivo
 npm run admin
