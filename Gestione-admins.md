@@ -11,6 +11,8 @@ Entrare nella cartella in cui si ha clonato il progetto (dove si trova il docker
 ```bash
 docker-compose exec backend npm run admin
 ```
+_NB: In caso non funzioni, provare con `sudo` o `docker compose` al posto di `docker-compose`_
+
 Avvia il menù interattivo console con tutte le funzionalità:
 - Creazione nuovi admin
 - Promozione utenti esistenti ad admin
