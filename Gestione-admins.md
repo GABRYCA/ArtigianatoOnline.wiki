@@ -2,6 +2,9 @@
 
 Sistema per la gestione degli utenti amministratori da console.
 
+## Prima di iniziare
+Entrare nella cartella in cui si ha clonato il progetto (dove si trova il docker-compose.yml) con `cd percorso/ArtigianatoOnline`.
+
 ## Comandi Disponibili
 
 ### Menù Interattivo
