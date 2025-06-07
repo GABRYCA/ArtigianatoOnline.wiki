@@ -1,5 +1,5 @@
 ### Creazione VPS Azure (Saltare in caso si avesse già una VPS)
-- Creare account Azure (Esiste anche un piano gratuito e studenti. Url normale: https://signup.azure.com/signup), oppure cercare su Google e seguire i passaggi.
+- Creare account Azure (Esiste anche un piano gratuito e studenti. URL registrazione normale: https://signup.azure.com/signup), oppure cercare su Google e seguire i passaggi.
 - Una volta completata la registrazione e la verifica, per il progetto useremo una delle `Linux Virtual Machine` del piano gratuito (soddisfano i requisiti minimi, offrono 750 ore gratuite mensili, e si possono ridimensionare/scalare più tardi). Aprire quindi https://portal.azure.com/#view/Microsoft_Azure_Billing/FreeServicesBlade e cercare "Linux Virtual Machine, premere quindi `Create`.
 - Scegliere la propria subscription (nel nostro casi è già presente Azure for Students), verrà creato un nuovo Resource Group automaticamente.
   - Virtual machine name: nome a scelta, per esempio azure-1
