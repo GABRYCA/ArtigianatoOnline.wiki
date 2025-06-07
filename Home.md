@@ -8,6 +8,14 @@
 - Un dominio .tld (eg: [anonymousgca.eu](https://anonymousgca.eu)).
 - Conoscenze di base di manipolazione dei DNS (eg: con Cloudflare).
 
+## Strumenti utilizzati:
+- Docker e Docker Compose
+- PostgreSQL
+- Nginx (E Nginx Proxy Manager in modalità Reverse Proxy)
+- Express.js (Backend)
+- Node.js (Backend)
+- Bootstrap 5.3 e jQuery (Frontend)
+
 ## Installazione:
 - [VPS](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Installazione-su-VPS-(Ubuntu))
 - Cloud con supporto Docker
