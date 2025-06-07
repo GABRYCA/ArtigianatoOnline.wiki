@@ -14,7 +14,7 @@
 
 ## API:
 L'API è disponibile in forma di Swagger con standard OpenAPI 3.0.0.
-A seguito dell'installazione, se si hanno settati correttamente i DNS e Nginx Proxy Manager correttamente, sarà su: [https://swagger.dominio.tld/api-docs](https://swagger.dominio.tld/api-docs).
+A seguito dell'installazione, se si hanno settati i DNS e Nginx Proxy Manager correttamente, sarà su: [https://swagger.dominio.tld/api-docs](https://swagger.dominio.tld/api-docs).
 Le chiamate all'API possono essere fatte direttamente ai diversi endpoints /api, eg: [https://swagger.dominio.tld/api/products](https://swagger.dominio.tld/api/products).
 
 #### Principali Endpoints:
