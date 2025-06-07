@@ -112,7 +112,7 @@ Come eseguire un rollback del progetto ad uno stato precedente: [qui](https://gi
 [Guida](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Testing-(Unit-e-Integration-Testing))
 
 ## Backups
-[Guida](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Backups#esecuzione-backup-manuale)
+[Guida](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Backups)
 
 ## Workflow (aggiornamento automatico)
 [Guida](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Workflow-e-aggiornamento-automatico)
