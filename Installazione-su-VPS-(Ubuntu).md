@@ -1,6 +1,8 @@
 ### Creazione VPS Azure (Saltare in caso si avesse già una VPS)
 - Creare account Azure (Esiste anche un piano gratuito e studenti. URL registrazione normale: https://signup.azure.com/signup), oppure cercare su Google e seguire i passaggi.
 - Una volta completata la registrazione e la verifica, per il progetto useremo una delle `Linux Virtual Machine` del piano gratuito (soddisfano i requisiti minimi, offrono 750 ore gratuite mensili, e si possono ridimensionare/scalare più tardi). Aprire quindi https://portal.azure.com/#view/Microsoft_Azure_Billing/FreeServicesBlade e cercare "Linux Virtual Machine, premere quindi `Create`.
+
+![azure-1-linux_virtual_machine](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-1.png)
 - Scegliere la propria subscription (nel nostro casi è già presente Azure for Students), verrà creato un nuovo Resource Group automaticamente.
   - Virtual machine name: nome a scelta, per esempio azure-1
   - Region: scegliere una disponibile che più si preferisce (se più vicina alla propria clientela, meglio).
@@ -14,11 +16,22 @@
   - Public inbound ports: "Allow selected ports"
   - Select Inbound ports: Selezionare "HTTP (80), HTTPS (443), SSH(22)", è importante per poter accedere al sito che hosteremo sulla VPS più tardi, ma possiamo sempre aprirle dalla Dashboard Azure più tardi.
 - Premere Next: Review + Create
-- Verificare che le impostazioni siano corrette e premere "Create". Potrebbero essere richiesto di scaricare le chiavi SSH, scaricarle e conservarle in un posto sicuro. Attendere che la creazione sia completata prima di proseguire.
+
+![azure-2](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-2.png)
+- Verificare che le impostazioni siano corrette e premere "Create". Potrebbero essere richiesto di scaricare le chiavi SSH, scaricarle e conservarle in un posto sicuro. **SERVIRANNO PER CONNETTERSI ALLA VPS CON SSH!**. Attendere che la creazione sia completata prima di proseguire.
 - Tornare alla Home di Azure https://portal.azure.com/#home e premere su "Resource groups".
+
+![azure-3](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-3.png)
 - Selezionare il Resource Group appena creato. Si aprirà una Overview, Cliccare in "Resources" sulla VPS appena creata.
+
+![azure-4](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-4.png)
 - Annotarsi il Public IP Address, poi passare in "Networking" e "Network settings".
-- Scrollare la pagino fino a "Rules", verificare che siano già aperte le porte 80, 443 e 22. Se non lo fossero, aprirle cliccando su "Create port rule" -> Inbound port rule e aggiungere le porte mancanti (eseguire i seguenti passaggi per la porta 81, in caso di problemi con l'API aprire anche la porta 3000, e anche 80 e 443 nel caso non ci siano già).
+
+![azure-5](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-5.png)
+- Scrollare la pagino fino a "Rules", verificare che siano già aperte le porte 80, 443 e 22. Se non lo fossero, aprirle cliccando su "Create port rule" -> Inbound port rule e aggiungere le porte mancanti (eseguire i seguenti passaggi per la porta 81, in caso di problemi con l'API aprire anche la porta 3000, e anche 80 e 443 nel caso non ci siano già)
+
+![azure-6](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-6.png)
+- Apertura porte:
   - Source: Any
   - Source port ranges: *
   - Destination: Any
@@ -29,7 +42,10 @@
   - Pririty: Non toccare (tranne in case d'errore)
   - Name: Nome a scelta (per esempio, NginxProxyManager per la porta 81
 - Premere "Add" e attendere che siano applicate.
-Fine, avete creato una VPS Azure pronta per iArtigianato Online.
+
+![azure-7](https://raw.githubusercontent.com/GABRYCA/ArtigianatoOnline/refs/heads/deployment/Deployment/img/azure-7.png)
+
+Fine, avete creato una VPS Azure pronta per Artigianato Online.
 
 # Installazione su VPS (Ubuntu)
 
