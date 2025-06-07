@@ -1,4 +1,4 @@
-# Documentazione tecnica Artigianato Online
+# Documentazione Artigianato Online
 
 ### Requisiti:
 - Una piattaforma cloud che supporti docker e deployment con docker compose OPPURE una VPS (Azure per esempio).
