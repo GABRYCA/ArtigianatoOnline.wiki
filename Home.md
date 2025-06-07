@@ -77,6 +77,24 @@ PostgresSQL
 #### Schema ER:
 ![Schema ER](https://github.com/GABRYCA/ArtigianatoOnline/blob/database/Database/img/schema.png?raw=true)
 
+### Schema Architetturale:
+```
++------------------+      +------------------+      +--------------------+
+|     Frontend     | <--> |      Backend     | <--> |      Database      |
+|     (Nginx)      |      |     (Node.js)    |      |    (PostgreSQL)    |
++------------------+      +------------------+      +--------------------+
+        |                       |                         |
+        |                       |                         |
+        +-----------------------+-------------------------+
+                                |
+                                |
+                                |
+                  +-----------------------------+
+                  |    Nginx Proxy Manager      |
+                  |      (Reverse Proxy)        |
+                  +-----------------------------+
+```
+
 ## Rollback:
 Come eseguire un rollback del progetto ad uno stato precedente: [qui](https://github.com/GABRYCA/ArtigianatoOnline/wiki/Rollback)
 
