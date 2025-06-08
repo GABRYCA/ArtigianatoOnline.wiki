@@ -15,7 +15,7 @@ Fare un git push dello stato precedente:
 ```
 git push origin deployment
 ```
-Nota: deployment è il branch usato in questo progetto di default. Se si ha creato un altro branch di deployment, usate quello.
+Nota: deployment è il branch usato in questo progetto di default. Se si avesse creato un altro branch di deployment, usate quello.
 
 Questo dovrebbe anche attivare una github action automatica (con workflow), nello specifico rilancerà docker compose con le modifiche precedenti.
 
