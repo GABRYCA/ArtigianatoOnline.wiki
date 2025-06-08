@@ -3,7 +3,7 @@
 I backup possono essere eseguiti manualmente tramite script apposito: `backup.sh`
 
 ### Backup:
-- Innanzitutto, entrare nella cartella del progetto in cui è presente il `backup.sh` con `cd cartella`.
+- Innanzitutto, entrare nella cartella del progetto in cui è presente il `backup.sh` con `cd cartella` (solitamente la root, `cd ArtigianatoOnline`).
 - Rendere lo script eseguibile con `sudo chmod +x backup.sh`.
 - Eseguire lo script con `sudo ./backup.sh`.
 - A seguito dell'esecuzione, una cartella backup sarà creata contenente un backup dei volumi e componenti più importanti del progetto.
