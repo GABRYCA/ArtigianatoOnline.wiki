@@ -13,7 +13,7 @@ docker-compose exec backend npm run admin
 ```
 _NB: In caso non funzioni, provare con `sudo` o `docker compose` al posto di `docker-compose`_
 
-Avvia il menù interattivo console con tutte le funzionalità:
+### Funzionalità:
 - Creazione nuovi admin
 - Promozione utenti esistenti ad admin
 - Lista di tutti gli admin
