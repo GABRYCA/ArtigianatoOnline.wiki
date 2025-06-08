@@ -20,10 +20,11 @@ Nota: deployment è il branch usato in questo progetto di default. Se si avesse 
 Questo dovrebbe anche attivare una github action automatica (con workflow), nello specifico rilancerà docker compose con le modifiche precedenti.
 
 ## Riavvio manuale
-In altro caso, potrebbe essere necessario riavviare manualmente il progetto, quindi eseguire i seguenti comandi:
+In altre casistiche, potrebbe essere necessario riavviare manualmente il progetto, quindi eseguire i seguenti comandi:
 ```
 git pull origin deployment
 sudo docker compose down --remove-orphans
 sudo docker compose up -d --build
 ```
 Come nella nota precedente, cambiare deployment con il branch in uso se necessario.
+Inoltre, variare tra con e senza `sudo` il comando e `docker compose` o `docker-compose` in base alla versione installata di Docker.
